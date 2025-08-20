@@ -1,0 +1,18 @@
+﻿## Ignorar archivos de Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.vc.db
+*.vc.vc.opendb
+
+## Ignorar archivos de compilación
+*.dll
+*.exe
+*.pdb
+*.json
+
+## Ignorar archivos de usuario
+*.userprefs
